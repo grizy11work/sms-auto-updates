@@ -1,6 +1,6 @@
 {
-  "version": "1.16.0",
-  "notes": "Báo tin khách trả lời theo máy/SIM (Phản hồi, Lịch sử gửi, CSV); giao diện Tạo chiến dịch gọn hơn, có dự báo thời gian chạy; mở thêm SIM không cần mã mới; kết nối ổn định hơn",
-  "url": "sms-auto-update-1.16.0.zip",
-  "size": 795147
+  "version": "1.16.1",
+  "notes": "Báo tin khách trả lời theo máy/SIM (Phản hồi, Lịch sử gửi, CSV); giao diện Tạo chiến dịch gọn hơn, có dự báo thời gian chạy; mở thêm SIM không cần mã mới; bỏ mục xoá/lọc số không phải VinaPhone; kết nối ổn định hơn",
+  "url": "sms-auto-update-1.16.1.zip",
+  "size": 794730
 }
