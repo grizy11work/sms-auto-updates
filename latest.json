@@ -1,6 +1,6 @@
 {
-  "version": "1.16.2",
-  "notes": "Thêm Chia thành nhóm: lọc nhà mạng rồi chia lô cho nhiều người/SIM, không trùng số; xuất Excel theo nhóm đang lọc",
-  "url": "sms-auto-update-1.16.2.zip",
-  "size": 799478
+  "version": "1.16.3",
+  "notes": "Them ma nhom gon theo lo + nha mang + phan (vd L3-VT-05) va Bang ma nhom de tra",
+  "url": "sms-auto-update-1.16.3.zip",
+  "size": 800647
 }
