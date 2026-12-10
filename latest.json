@@ -1,6 +1,6 @@
 {
-  "version": "1.16.1",
-  "notes": "Báo tin khách trả lời theo máy/SIM (Phản hồi, Lịch sử gửi, CSV); giao diện Tạo chiến dịch gọn hơn, có dự báo thời gian chạy; mở thêm SIM không cần mã mới; bỏ mục xoá/lọc số không phải VinaPhone; kết nối ổn định hơn",
-  "url": "sms-auto-update-1.16.1.zip",
-  "size": 794730
+  "version": "1.16.2",
+  "notes": "Thêm Chia thành nhóm: lọc nhà mạng rồi chia lô cho nhiều người/SIM, không trùng số; xuất Excel theo nhóm đang lọc",
+  "url": "sms-auto-update-1.16.2.zip",
+  "size": 799478
 }
