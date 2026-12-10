@@ -1,6 +1,6 @@
 {
-  "version": "1.16.4",
-  "notes": "Gop mau SMS theo ten (NHAN 1-6 thanh nhom NHAN) cho gon; mac dinh nghi 6-7 phut giua 2 tin",
-  "url": "sms-auto-update-1.16.4.zip",
-  "size": 801162
+  "version": "1.16.5",
+  "notes": "Gop mau o Tao chien dich (xoay vong nhieu mau) theo nhom, co nut chon ca nhom",
+  "url": "sms-auto-update-1.16.5.zip",
+  "size": 801419
 }
